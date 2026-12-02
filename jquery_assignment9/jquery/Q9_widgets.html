@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .widget { display: inline-block; border: 1px solid #bbb; padding: 1rem; margin: .5rem; }
+    .active { background: #dceeff; border: 2px solid #1769aa; }
+    #modal { display: none; position: fixed; inset: 25% 20%; background: white; border: 2px solid #333; padding: 2rem; box-shadow: 0 0 0 100vmax #0006; }
+    #carouselText { font-size: 1.3rem; padding: 1rem; }
+  </style>
+  <!-- Version 1: assigned to jQuery1 -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script>
+    var jQuery1 = jQuery.noConflict(true);
+  </script>
+  <!-- Version 2: assigned to jQuery2 -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q9_widgets.js" defer></script>
+</head>
+<body>
+  <header><h1>Multi-jQuery Dashboard</h1></header>
+  <main>
+    <section aria-label="Carousel">
+      <h2>Carousel (jQuery 1)</h2>
+      <div id="carouselText">Widget 1</div>
+      <button id="previous">Previous</button><button id="next">Next</button>
+    </section>
+    <section aria-label="Dashboard widgets">
+      <h2>Widgets</h2>
+      <article class="widget" title="This is the sales widget">Sales Widget</article>
+      <article class="widget" title="This is the users widget">Users Widget</article>
+      <article class="widget" title="This is the reports widget">Reports Widget</article>
+    </section>
+    <button id="notify">Show Notification</button>
+    <section id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Notification</h2>
+      <p>You have a new dashboard notification.</p>
+      <button id="closeModal">Close</button>
+    </section>
+  </main>
+  <footer><p>jQuery 1 and jQuery 2 run independently using separate aliases.</p></footer>
+</body>
+</html>

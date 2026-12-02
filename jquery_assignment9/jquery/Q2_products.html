@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 - Product Highlight</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap: 1rem; }
+    .product { border: 1px solid #bbb; border-radius: 8px; padding: 1rem; cursor: pointer; }
+    .product.highlight { background: #fff2b3; }
+    .product.selected { outline: 3px solid #31865a; }
+    .product[data-discount] { border-color: #d97706; background-color: #fff7ed; }
+    .details { display: none; color: #444; }
+    .favorite { float: right; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q2_products.js" defer></script>
+</head>
+<body>
+  <header><h1>Featured Products</h1></header>
+  <main>
+    <section class="products" aria-label="Product list">
+      <article class="product" data-stock="yes" data-discount="20"><button class="favorite" aria-label="Favorite">♡</button><h2>Headphones</h2><p>₹2,000</p><p class="details">Wireless, noise-cancelling headphones.</p></article>
+      <article class="product" data-stock="yes"><button class="favorite" aria-label="Favorite">♡</button><h2>Keyboard</h2><p>₹1,500</p><p class="details">Mechanical keyboard with backlight.</p></article>
+      <article class="product" data-stock="no" data-discount="10"><button class="favorite" aria-label="Favorite">♡</button><h2>Smart Watch</h2><p>₹3,500</p><p class="details">Fitness tracking and notifications.</p></article>
+      <article class="product" data-stock="yes"><button class="favorite" aria-label="Favorite">♡</button><h2>Mouse</h2><p>₹700</p><p class="details">Ergonomic wireless mouse.</p></article>
+      <article class="product" data-stock="yes" data-discount="15"><button class="favorite" aria-label="Favorite">♡</button><h2>Speaker</h2><p>₹2,800</p><p class="details">Portable Bluetooth speaker.</p></article>
+    </section>
+  </main>
+</body>
+</html>

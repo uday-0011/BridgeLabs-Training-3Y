@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q1 - Welcome Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .panel { padding: 1rem; background: #eef5ff; border-radius: 8px; max-width: 650px; }
+    button { margin: .3rem; padding: .6rem .9rem; cursor: pointer; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q1_welcome.js" defer></script>
+</head>
+<body>
+  <header><h1>Welcome to Our Website</h1></header>
+  <main>
+    <section class="panel" aria-labelledby="greeting">
+      <h2 id="greeting">Welcome!</h2>
+      <p id="welcomeMessage">We are glad you are here. Explore, learn, and enjoy your visit.</p>
+      <button id="changeGreeting" type="button">Change Greeting</button>
+      <button id="toggleWelcome" type="button">Toggle Welcome Message</button>
+      <button id="greetingAlert" type="button">Click Greeting</button>
+    </section>
+  </main>
+  <footer><p>Have a productive day!</p></footer>
+</body>
+</html>

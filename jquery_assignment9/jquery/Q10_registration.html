@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q10 - Registration Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    form { max-width: 420px; display: grid; gap: .7rem; }
+    input { padding: .65rem; border: 1px solid #999; border-radius: 4px; }
+    input.invalid { border: 2px solid red; background: #fff1f1; }
+    .error { color: #b00020; min-height: 1em; }
+    #success { color: #176b36; font-weight: bold; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q10_registration.js" defer></script>
+</head>
+<body>
+  <header><h1>Create an Account</h1></header>
+  <main>
+    <form id="registrationForm" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name">
+      <small class="error" id="nameError"></small>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+      <small class="error" id="emailError"></small>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="new-password">
+      <small class="error" id="passwordError"></small>
+
+      <button type="submit">Register</button>
+      <p id="success" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>

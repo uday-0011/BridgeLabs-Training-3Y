@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 - Interactive FAQ</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .faq-item { max-width: 700px; border-bottom: 1px solid #ccc; padding: .7rem; }
+    .question { cursor: pointer; }
+    .answer { display: none; padding: .5rem; background: #f4f7fa; }
+    input { padding: .5rem; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q3_faq.js" defer></script>
+</head>
+<body>
+  <header><h1>Frequently Asked Questions</h1></header>
+  <main>
+    <section aria-label="Frequently asked questions">
+      <article class="faq-item"><h2 class="question">What is jQuery?</h2><div class="answer"><p>jQuery is a JavaScript library that simplifies DOM manipulation and events.</p><label>Ask a follow-up: <input type="text" placeholder="Type here"></label></div></article>
+      <article class="faq-item"><h2 class="question">Is jQuery a programming language?</h2><div class="answer"><p>No. It is a JavaScript library.</p></div></article>
+      <article class="faq-item"><h2 class="question">What does ready() do?</h2><div class="answer"><p>It runs code after the DOM has been loaded.</p></div></article>
+      <article class="faq-item"><h2 class="question">What is an event handler?</h2><div class="answer"><p>It is code that runs in response to an event such as click or hover.</p></div></article>
+      <article class="faq-item"><h2 class="question">What does hide() do?</h2><div class="answer"><p>It hides a selected element.</p></div></article>
+    </section>
+  </main>
+</body>
+</html>

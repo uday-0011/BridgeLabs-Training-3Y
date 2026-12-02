@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q8 - Blog Admin</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .post { border: 1px solid #bbb; padding: 1rem; margin: .6rem 0; }
+    .featured { background: #fff3c4; }
+    .tag { display: inline-block; padding: .2rem .5rem; margin: .2rem; background: #e5e7eb; border-radius: 12px; }
+    button { margin: .25rem; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q8_blog.js" defer></script>
+</head>
+<body>
+  <header><h1>Blog Admin Panel</h1></header>
+  <main>
+    <section aria-label="Post controls">
+      <button id="addPost">Add New Post</button>
+      <button id="prependPost">Prepend Featured Post</button>
+      <button id="removePost">Remove Last Post</button>
+      <button id="addTag">Add Tag to First Post</button>
+      <button id="highlightKeywords">Highlight Keywords</button>
+    </section>
+    <section id="posts" aria-label="Blog posts">
+      <article class="post"><h2>Learning JavaScript</h2><p>JavaScript makes websites interactive and dynamic.</p></article>
+      <article class="post"><h2>Why Learn jQuery?</h2><p>jQuery simplifies common JavaScript tasks.</p></article>
+      <article class="post"><h2>Web Development Tips</h2><p>Practice HTML, CSS, and JavaScript every day.</p></article>
+      <article class="post"><h2>Building Projects</h2><p>Projects help strengthen programming skills.</p></article>
+      <article class="post"><h2>Career Preparation</h2><p>Consistent practice helps with interviews.</p></article>
+    </section>
+  </main>
+</body>
+</html>

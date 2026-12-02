@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q4 - Special Offers</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .banner { padding: 1rem; margin: .6rem 0; background: #e7f2ff; border-radius: 8px; }
+    button { margin: .25rem; padding: .5rem; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q4_offers.js" defer></script>
+</head>
+<body>
+  <header><h1>Special Offers</h1></header>
+  <main>
+    <section id="banners" aria-label="Promotional banners">
+      <article class="banner"><h2>Offer 1: 20% off electronics</h2><p>Limited-time savings on selected devices.</p><button class="hide" type="button">Hide</button></article>
+      <article class="banner"><h2>Offer 2: Free delivery</h2><p>Free delivery on orders above ₹999.</p><button class="hide" type="button">Hide</button></article>
+      <article class="banner"><h2>Offer 3: Student discount</h2><p>Extra savings for students.</p><button class="hide" type="button">Hide</button></article>
+    </section>
+    <section aria-label="Banner controls">
+      <button id="showAll">Show All</button><button id="slideUp">Slide Up</button><button id="slideDown">Slide Down</button>
+      <button id="fadeOut">Fade Out</button><button id="fadeIn">Fade In</button>
+      <button id="rotate">Start Auto Rotation</button><button id="stopRotate">Stop Rotation</button>
+    </section>
+  </main>
+</body>
+</html>

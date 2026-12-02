@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 - Team Directory</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .department { border: 1px solid #bbb; padding: 1rem; margin: 1rem 0; }
+    .member { padding: .5rem; margin: .3rem; border: 1px solid #ddd; }
+    .highlight { background: #fff0b3; }
+    .contact { display: none; color: #1769aa; }
+    .dept-title { cursor: pointer; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q5_team.js" defer></script>
+</head>
+<body>
+  <header><h1>Team Members Directory</h1></header>
+  <main>
+    <button id="toggleTeam">Collapse / Expand Team</button>
+    <button id="randomEmployee">Select Random Employee</button>
+    <section id="team">
+      <section class="department">
+        <h2 class="dept-title">Engineering Department</h2>
+        <div class="members">
+          <article class="member manager"><strong>Manager: Asha</strong><p class="contact">asha@example.com</p></article>
+          <article class="member report"><strong>Developer: Ravi</strong><p class="contact">ravi@example.com</p></article>
+          <article class="member report"><strong>Tester: Neha</strong><p class="contact">neha@example.com</p></article>
+        </div>
+      </section>
+      <section class="department">
+        <h2 class="dept-title">Marketing Department</h2>
+        <div class="members">
+          <article class="member manager"><strong>Manager: Karan</strong><p class="contact">karan@example.com</p></article>
+          <article class="member report"><strong>Designer: Meera</strong><p class="contact">meera@example.com</p></article>
+          <article class="member report"><strong>Content Writer: Dev</strong><p class="contact">dev@example.com</p></article>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
