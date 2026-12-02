@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav@example.com",
+      "password": "demo-pass-1"
+    },
+    {
+      "id": 2,
+      "name": "Diya Verma",
+      "email": "diya@example.com",
+      "password": "demo-pass-2"
+    },
+    {
+      "id": 3,
+      "name": "Kabir Singh",
+      "email": "kabir@example.com",
+      "password": "demo-pass-3"
+    },
+    {
+      "id": 4,
+      "name": "Meera Gupta",
+      "email": "meera@example.com",
+      "password": "demo-pass-4"
+    },
+    {
+      "id": 5,
+      "name": "Rohan Das",
+      "email": "rohan@example.com",
+      "password": "demo-pass-5"
+    }
+  ]
+}

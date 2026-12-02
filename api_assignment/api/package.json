@@ -1,0 +1,16 @@
+{
+  "name": "api-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "q1": "json-server --watch Q1_db.json --port 3001",
+    "q2": "json-server --watch Q2_db.json --port 3002",
+    "q3": "json-server --watch Q3_db.json --port 3003",
+    "q4": "json-server --watch Q4_db.json --port 3004",
+    "q5": "json-server --watch Q5_db.json --port 3005",
+    "q6": "json-server --watch Q6_db.json --port 3006"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

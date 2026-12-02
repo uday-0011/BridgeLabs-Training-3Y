@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q1 - Real-Time Product Search</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:2rem}.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin-top:1rem}
+    .product{border:1px solid #ccc;border-radius:8px;padding:1rem}.product img{width:100%;max-width:160px;height:110px;object-fit:contain}
+    #loading{display:none;color:#1769aa}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="Q1_live_search.js" defer></script>
+</head>
+<body>
+<header><h1>Product Live Search</h1></header>
+<main><section>
+  <label for="search">Search products</label><br>
+  <input id="search" type="search" placeholder="Type a product name...">
+  <p id="loading" role="status">Loading products...</p>
+  <div id="results" class="results" aria-live="polite"></div>
+</section></main>
+</body></html>

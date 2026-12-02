@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav"
+    },
+    {
+      "id": 2,
+      "name": "Diya"
+    },
+    {
+      "id": 3,
+      "name": "Kabir"
+    },
+    {
+      "id": 4,
+      "name": "Meera"
+    },
+    {
+      "id": 5,
+      "name": "Rohan"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "total": 1200
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "total": 800
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "total": 2500
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "total": 400
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "total": 999
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse",
+      "price": 700
+    },
+    {
+      "id": 2,
+      "name": "Keyboard",
+      "price": 1500
+    },
+    {
+      "id": 3,
+      "name": "Monitor",
+      "price": 9000
+    },
+    {
+      "id": 4,
+      "name": "Headphones",
+      "price": 2200
+    },
+    {
+      "id": 5,
+      "name": "Webcam",
+      "price": 1800
+    }
+  ]
+}
